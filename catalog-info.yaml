@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+
+metadata:
+  name: backstage-demo-service
+  description: Demo service for Enterprise IDP
+
+spec:
+  type: service
+  lifecycle: production
+  owner: user:default/guest
